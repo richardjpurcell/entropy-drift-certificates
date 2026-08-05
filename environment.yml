@@ -1,0 +1,9 @@
+name: entropy-drift-certificates
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - numpy==2.3.5
+      - matplotlib==3.10.8

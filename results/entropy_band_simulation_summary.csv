@@ -1,0 +1,4 @@
+rho,certified_gap_bits_per_slot,certified_hitting_time_bound_slots,empirical_mean_hitting_time_slots,empirical_hitting_time_p05_slots,empirical_hitting_time_p95_slots,empirical_mean_decrement_bits_per_slot
+0.0,2.1108145213899867,47.375076770908926,13.3126,12.0,15.0,3.816402571973319
+0.2,1.6886516171119892,59.21884596363616,16.5402,15.0,18.0,3.0332143632954396
+0.5,1.0554072606949934,94.75015354181785,26.1984,23.0,30.0,1.9024184584992312
