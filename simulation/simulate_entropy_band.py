@@ -13,6 +13,11 @@ import csv
 import math
 from pathlib import Path
 
+import matplotlib as mpl
+
+mpl.rcParams["pdf.fonttype"] = 42
+mpl.rcParams["ps.fonttype"] = 42
+
 import matplotlib.pyplot as plt
 import numpy as np
 
