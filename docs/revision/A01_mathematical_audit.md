@@ -1,6 +1,6 @@
 # A01 — Mathematical audit of the v14 baseline
 
-Date: 2026-12-02  
+Date: 2026-12-02
 Baseline: `tnsm-v14-baseline` (`c449a2c`); reproduction record: `1fda662`.
 
 ## Scope and status
