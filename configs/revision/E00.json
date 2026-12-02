@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "master_seed": 20261202,
+  "replicates": 5000,
+  "batch_size": 100,
+  "horizon": 50,
+  "n": 100,
+  "m": 10,
+  "eps": 0.1,
+  "eta": 0.1,
+  "q": 0.0,
+  "rho": [0.0, 0.2, 0.5],
+  "baseline_seed": 20260804,
+  "comparison_z_limit": 4.0,
+  "purpose": "E00 baseline verification, not E01 comparative evidence"
+}
