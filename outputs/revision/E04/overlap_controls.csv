@@ -1,0 +1,4 @@
+condition,policy,control,max_abs_difference,passed
+report-error-v0.1-r0.2,GREEDY-matched,E01_baseline_overlap,0.0,True
+report-error-v0.1-r0.2,GREEDY-assumed,E01_baseline_overlap,0.0,True
+report-error-v0.1-r0.2,RR-assumed,E01_baseline_overlap,0.0,True

@@ -1,0 +1,103 @@
+{
+  "actual_replicates": 1000,
+  "actual_seed": 20261202,
+  "code_commit": "2563a6266b074687212c11d2eb7994099a1ebc7b",
+  "config": {
+    "actual_eps": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5
+    ],
+    "batch_size": 100,
+    "bootstrap_resamples": 2000,
+    "bootstrap_seed": 20261203,
+    "endpoints": [
+      20,
+      200
+    ],
+    "eps": 0.1,
+    "exact_shared_fixture": {
+      "eps": 0.1,
+      "horizon": 12,
+      "m": 1,
+      "n": 2,
+      "rho": 0.2
+    },
+    "horizon": 200,
+    "loss_alpha": [
+      0,
+      0.5,
+      1
+    ],
+    "loss_persistence": [
+      0,
+      0.5,
+      0.9
+    ],
+    "loss_rho": [
+      0.005,
+      0.2
+    ],
+    "m": 10,
+    "master_seed": 20261202,
+    "mixture": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "n": 100,
+    "replicates": 1000,
+    "rho": 0.2,
+    "schema_version": 1,
+    "target_fraction": 0.6
+  },
+  "dirty_before": false,
+  "e03_manifest_sha256": "bedaa2c0da05c282770c3e0d81899e5301257bb5d1898c3f5f650f9b40abd3ae",
+  "inputs": {
+    "configs/revision/E04.json": "9e7010221de449e073a21e6d3797a7bf8c56d2e90cad573c46d0aea64402ad62",
+    "scripts/A03_feasibility.py": "312bd780c213bc253c900416d4cb3d0e66ccfce53adbf1ff835baf8c8ac21ea5",
+    "scripts/A04_dynamic_feasibility.py": "2988a36716d0ae9e4afee3fa2b608cb9f185c028ecc188318fc618cd846c91bd",
+    "scripts/A05_model_validity.py": "e194335d2484ebeadd1c456e892ea22afc75108792696322556485cc89646ecb",
+    "scripts/run_E01.py": "46d8ea762bda035eefdd3182b7f4c60ece8f53f6d11833f5290cb0b3bc8817da",
+    "scripts/run_E02.py": "d582ca0c431f9de0b74cc7d385cbffe8116a18688eccaeff3221947cbdfaccf2",
+    "scripts/run_E03.py": "681d19f801940145f41f718083aacf811764cb71fd0ab10eedc35c3c547468bc",
+    "scripts/run_E04.py": "62ace2991fcfbd6572f8e48de7db6570d61a9bfbfe41c677b951d4981ad5da00",
+    "simulation/revision/core.py": "b093984c029fbf7eebae8ddff2086977ef1a1c333f748d307921c57b2203b81d",
+    "simulation/revision/violations.py": "69f2e4a3a0ce9f1d383c492252e250e3bbd3e1966317b0b0a9d037005031bece",
+    "tests/test_E04.py": "dae8bc600d2a63dd5771adee77b08fdb78ff4ae5dd64a2b6237a2e24541895e5"
+  },
+  "mode": "primary",
+  "numerical_settings": {
+    "greedy_log_odds_round_decimals": 12,
+    "reference_zero_logodds_tolerance": 1e-12
+  },
+  "numpy": "2.4.6",
+  "outputs": {
+    "controls.csv": "f888f21e234b4e73020482c8daef3406c365ca1f9e73d85d1074ce9f33c47a29",
+    "exact_shared_fixture.csv": "7757c4ef6ac32486ff9dd6c2cb64b5a690ac25c6a427f66804a3c7be657fe33d",
+    "mean_trajectories.csv": "d68b5c2434c6e3c3c5ae7a9641cc5930b434de6cc99a0b48b6fb4ba517fd751d",
+    "overlap_controls.csv": "2079de3d5a964b3cec23268e0b272d5e88a66c69c49f9fa13656880965331b78",
+    "paired_contrasts.csv": "44747a8a62ba3e6075b3f24fab913814fd216da8e2b18ed83f00660a2a17ccaf",
+    "summary.csv": "62f510c0b1b8f1353600025e5282be84603aa233fca84743b18e0565d1d774f1",
+    "trials.csv.gz": "53db652358f26f69f038cbf10d48d81eb256fc278d2b8f4853d68aba6d6f5861"
+  },
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.11.15",
+  "row_counts": {
+    "controls.csv": 52,
+    "exact_shared_fixture.csv": 65,
+    "mean_trajectories.csv": 16884,
+    "overlap_controls.csv": 3,
+    "paired_contrasts.csv": 2336,
+    "summary.csv": 168,
+    "trials.csv.gz": 168000
+  },
+  "schema_version": 1,
+  "scope": "Synthetic static violations; no certificate applied; all targets marginal entropy; exact block reference same history; paired descriptive intervals; loss-mask conditional MI for correlated state-independent erasures; A05 logloss joint, here marginal per component except labeled joint score.",
+  "status_before": "",
+  "study": "E04"
+}
