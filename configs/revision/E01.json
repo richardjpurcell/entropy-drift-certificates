@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "n": 100,
+  "m": 10,
+  "eta": 0.1,
+  "prior": 0.5,
+  "horizon": 200,
+  "replicates": 1000,
+  "batch_size": 100,
+  "master_seed": 20261202,
+  "bootstrap_seed": 20261203,
+  "bootstrap_resamples": 2000,
+  "policies": ["RR", "AGE", "BAND", "GREEDY"],
+  "targets": [20, 40, 60, 80, "v14_threshold"],
+  "primary_target": 60,
+  "conditions": [
+    {"id": "static-e000-r020", "eps": 0, "rho": 0.2, "q": 0},
+    {"id": "static-e001-r020", "eps": 0.01, "rho": 0.2, "q": 0},
+    {"id": "static-e005-r020", "eps": 0.05, "rho": 0.2, "q": 0},
+    {"id": "static-e010-r020", "eps": 0.1, "rho": 0.2, "q": 0},
+    {"id": "static-e020-r020", "eps": 0.2, "rho": 0.2, "q": 0},
+    {"id": "static-e010-r000", "eps": 0.1, "rho": 0, "q": 0},
+    {"id": "static-e010-r0005", "eps": 0.1, "rho": 0.005, "q": 0},
+    {"id": "static-e010-r001", "eps": 0.1, "rho": 0.01, "q": 0},
+    {"id": "static-e010-r005", "eps": 0.1, "rho": 0.05, "q": 0},
+    {"id": "static-e010-r050", "eps": 0.1, "rho": 0.5, "q": 0},
+    {"id": "dynamic-e000-r020", "eps": 0, "rho": 0.2, "q": 0.003},
+    {"id": "dynamic-e010-r020", "eps": 0.1, "rho": 0.2, "q": 0.003}
+  ]
+}
