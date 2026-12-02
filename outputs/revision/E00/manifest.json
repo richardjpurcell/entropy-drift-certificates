@@ -1,0 +1,60 @@
+{
+  "code_commit": "5ba6676ff9f1c8e1f924ea057efc6191c36e482a",
+  "config": {
+    "baseline_seed": 20260804,
+    "batch_size": 100,
+    "comparison_z_limit": 4.0,
+    "eps": 0.1,
+    "eta": 0.1,
+    "horizon": 50,
+    "m": 10,
+    "master_seed": 20261202,
+    "n": 100,
+    "purpose": "E00 baseline verification, not E01 comparative evidence",
+    "q": 0.0,
+    "replicates": 5000,
+    "rho": [
+      0.0,
+      0.2,
+      0.5
+    ],
+    "schema_version": 1
+  },
+  "dirty_before": false,
+  "gate_pass": true,
+  "inputs": {
+    "configs/revision/E00.json": "62d4f0fe8f7f9db30f9316765403d74e6c0f4506ee05d057b8f38ea53e87c4ce",
+    "results/entropy_band_simulation_summary.csv": "5cf65042b8dd590fdcb5b0c9579b9cf75dcf0e5b425b34b7cee72aed51832d50",
+    "scripts/A03_feasibility.py": "312bd780c213bc253c900416d4cb3d0e66ccfce53adbf1ff835baf8c8ac21ea5",
+    "scripts/A04_dynamic_feasibility.py": "2988a36716d0ae9e4afee3fa2b608cb9f185c028ecc188318fc618cd846c91bd",
+    "scripts/A05_model_validity.py": "e194335d2484ebeadd1c456e892ea22afc75108792696322556485cc89646ecb",
+    "scripts/run_E00.py": "bafa93e33859c30e8d1afccf31a01bd50ed40e1f3c236f3600c6a5b97e333050",
+    "simulation/revision/core.py": "b093984c029fbf7eebae8ddff2086977ef1a1c333f748d307921c57b2203b81d",
+    "simulation/simulate_entropy_band.py": "629631b9d51c861faa5358c3c025298ddf16e77a1ab2cdd4fc7f54c0a8fb64a2",
+    "tests/test_revision_core.py": "48e7141cd64df716a6a3faf200d0f34c5d188bad4e92c6694ca8d4ee7701e149"
+  },
+  "matplotlib": "3.11.1",
+  "numerical_settings": {
+    "band_log_odds_boundary_tolerance": 1e-12,
+    "greedy_log_odds_round_decimals": 12
+  },
+  "numpy": "2.4.6",
+  "outputs": {
+    "baseline_comparison.csv": "5421556ffd7c56b6bacda9db18070e48b57537dbe995a3516d73c764a2bf06ab",
+    "mean_trajectories.csv": "077dd82b10c685d3238b33fb0ea37a44b535a919526bf27242b4078ecb85f403",
+    "trials.csv": "81499a94dbab98b62f6df5e61fa63709ca1506349711f50a9a8e0fce28c8f167"
+  },
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.11.15",
+  "rng": "PCG64 SeedSequence([master_seed, replicate_id, stream_id]); streams initial/noise/loss/flip = 0/1/2/3",
+  "schema_version": 1,
+  "scope": "Screen of two independent Monte Carlo summaries, not formal equivalence; no comparison among policies.",
+  "status_before": "",
+  "study": "E00",
+  "threshold": 51.67859901662459,
+  "units": {
+    "duration": "slots",
+    "entropy": "bits",
+    "logloss": "bits per component"
+  }
+}
