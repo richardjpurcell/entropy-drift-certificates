@@ -1,0 +1,100 @@
+{
+  "actual_replicates": 1000,
+  "actual_seed": 20261202,
+  "bound_alarms": 0,
+  "code_commit": "3e739b79bb38df331ae828d937f41e8accfcc92d",
+  "config": {
+    "batch_size": 100,
+    "bootstrap_resamples": 2000,
+    "bootstrap_seed": 20261203,
+    "budget_q": 0.003,
+    "classification_tolerance_slots": 1e-08,
+    "duration": 20,
+    "eps": 0.1,
+    "eta": 0.1,
+    "extra_budgets": [
+      5,
+      20
+    ],
+    "horizon": 200,
+    "long_horizon": 1000,
+    "long_q": [
+      0.005,
+      0.01,
+      0.02
+    ],
+    "m": 10,
+    "master_seed": 20261202,
+    "mismatch_q": [
+      0.001,
+      0.003,
+      0.01,
+      0.02
+    ],
+    "n": 100,
+    "primary_target": 60,
+    "q": [
+      0,
+      0.0005,
+      0.001,
+      0.002,
+      0.003,
+      0.005,
+      0.01,
+      0.02,
+      0.15
+    ],
+    "replicates": 1000,
+    "rho": 0.2,
+    "schema_version": 1,
+    "targets": [
+      20,
+      40,
+      60,
+      80
+    ]
+  },
+  "dirty_before": false,
+  "e02_manifest_sha256": "3aa382e4a4071238885615fa74fff4ff3beb116e6a27660052586f95a586d4af",
+  "inputs": {
+    "configs/revision/E03.json": "e6a584004cd3ffde51184955503adb2201bc2504e59a33a20cd45661664da504",
+    "scripts/A03_feasibility.py": "312bd780c213bc253c900416d4cb3d0e66ccfce53adbf1ff835baf8c8ac21ea5",
+    "scripts/A04_dynamic_feasibility.py": "2988a36716d0ae9e4afee3fa2b608cb9f185c028ecc188318fc618cd846c91bd",
+    "scripts/run_E01.py": "46d8ea762bda035eefdd3182b7f4c60ece8f53f6d11833f5290cb0b3bc8817da",
+    "scripts/run_E02.py": "d582ca0c431f9de0b74cc7d385cbffe8116a18688eccaeff3221947cbdfaccf2",
+    "scripts/run_E03.py": "681d19f801940145f41f718083aacf811764cb71fd0ab10eedc35c3c547468bc",
+    "simulation/revision/core.py": "b093984c029fbf7eebae8ddff2086977ef1a1c333f748d307921c57b2203b81d",
+    "tests/test_E03.py": "ceaaa0bb990be438ec25bdbbe93bb02f9c1fdf5963cd0cda64cef8d2cdcd034f"
+  },
+  "mode": "primary",
+  "numerical_settings": {
+    "band_log_odds_boundary_tolerance": 1e-12,
+    "greedy_log_odds_round_decimals": 12,
+    "quadrature": "4096 left rectangles; floating-point, not interval certified"
+  },
+  "numpy": "2.4.6",
+  "outputs": {
+    "analytical_grid.csv": "8c69720a7a4576e096b8cca70d21729a36487472e9a22db43be6d2aaadbfd83e",
+    "controls.csv": "c034347cdee9bcfee782248f04db858606229713221e1345658550108f7366cb",
+    "mean_trajectories.csv": "b6f2a10a655cbdd2fb905c76ff5f49ad2a7cbd0873db113e6057075033501896",
+    "overlap_controls.csv": "cfb399ed03eba16c592d4ae208d1a7806eef322cffecf7c097ffb9c5ef924a49",
+    "paired_contrasts.csv": "fa826272d2471e1a7f04041fc89322e2e33fdc99437e0b8a2aa8d2c4cbbf1a72",
+    "summary.csv": "5894739c9d02eb834913a50a29e57e7eb7cd549f993be7cc5c50e5e7006c5270",
+    "trials.csv.gz": "3b589d987b2fe83801599f586151b8c7b4da436b9febcf4e29d188106bb8222f"
+  },
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.11.15",
+  "row_counts": {
+    "analytical_grid.csv": 44,
+    "controls.csv": 12,
+    "mean_trajectories.csv": 21660,
+    "overlap_controls.csv": 32,
+    "paired_contrasts.csv": 636,
+    "summary.csv": 204,
+    "trials.csv.gz": 204000
+  },
+  "schema_version": 1,
+  "scope": "Synthetic independent symmetric dynamics; matched certificates only; static-filter apparent hits not certified; shadow uses same observed history; 1000-slot follow-up separate; paired intervals descriptive.",
+  "status_before": "",
+  "study": "E03"
+}

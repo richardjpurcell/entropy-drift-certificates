@@ -1,0 +1,13 @@
+condition,policy,control,max_abs_difference,passed
+q0.005-m10-T1000,RR,long_prefix,0.0,True
+q0.005-m10-T1000,AGE,long_prefix,0.0,True
+q0.005-m10-T1000,BAND,long_prefix,0.0,True
+q0.005-m10-T1000,GREEDY,long_prefix,0.0,True
+q0.01-m10-T1000,RR,long_prefix,0.0,True
+q0.01-m10-T1000,AGE,long_prefix,0.0,True
+q0.01-m10-T1000,BAND,long_prefix,0.0,True
+q0.01-m10-T1000,GREEDY,long_prefix,0.0,True
+q0.02-m10-T1000,RR,long_prefix,0.0,True
+q0.02-m10-T1000,AGE,long_prefix,0.0,True
+q0.02-m10-T1000,BAND,long_prefix,0.0,True
+q0.02-m10-T1000,GREEDY,long_prefix,0.0,True
