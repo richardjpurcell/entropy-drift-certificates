@@ -1,0 +1,2 @@
+condition,replicates,slots,control,passed
+dynamic-e000-r020,1000,200,exact_report_age_greedy_same_sets_and_entropy,True

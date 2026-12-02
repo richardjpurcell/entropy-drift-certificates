@@ -1,0 +1,149 @@
+{
+  "actual_replicates": 1000,
+  "actual_seed": 20261202,
+  "bound_alarms": 0,
+  "code_commit": "16868d8b6eacc6fb001bbb82841e062103c25713",
+  "config": {
+    "batch_size": 100,
+    "bootstrap_resamples": 2000,
+    "bootstrap_seed": 20261203,
+    "conditions": [
+      {
+        "eps": 0,
+        "id": "static-e000-r020",
+        "q": 0,
+        "rho": 0.2
+      },
+      {
+        "eps": 0.01,
+        "id": "static-e001-r020",
+        "q": 0,
+        "rho": 0.2
+      },
+      {
+        "eps": 0.05,
+        "id": "static-e005-r020",
+        "q": 0,
+        "rho": 0.2
+      },
+      {
+        "eps": 0.1,
+        "id": "static-e010-r020",
+        "q": 0,
+        "rho": 0.2
+      },
+      {
+        "eps": 0.2,
+        "id": "static-e020-r020",
+        "q": 0,
+        "rho": 0.2
+      },
+      {
+        "eps": 0.1,
+        "id": "static-e010-r000",
+        "q": 0,
+        "rho": 0
+      },
+      {
+        "eps": 0.1,
+        "id": "static-e010-r0005",
+        "q": 0,
+        "rho": 0.005
+      },
+      {
+        "eps": 0.1,
+        "id": "static-e010-r001",
+        "q": 0,
+        "rho": 0.01
+      },
+      {
+        "eps": 0.1,
+        "id": "static-e010-r005",
+        "q": 0,
+        "rho": 0.05
+      },
+      {
+        "eps": 0.1,
+        "id": "static-e010-r050",
+        "q": 0,
+        "rho": 0.5
+      },
+      {
+        "eps": 0,
+        "id": "dynamic-e000-r020",
+        "q": 0.003,
+        "rho": 0.2
+      },
+      {
+        "eps": 0.1,
+        "id": "dynamic-e010-r020",
+        "q": 0.003,
+        "rho": 0.2
+      }
+    ],
+    "eta": 0.1,
+    "horizon": 200,
+    "m": 10,
+    "master_seed": 20261202,
+    "n": 100,
+    "policies": [
+      "RR",
+      "AGE",
+      "BAND",
+      "GREEDY"
+    ],
+    "primary_target": 60,
+    "prior": 0.5,
+    "replicates": 1000,
+    "schema_version": 1,
+    "targets": [
+      20,
+      40,
+      60,
+      80,
+      "v14_threshold"
+    ]
+  },
+  "dirty_before": false,
+  "e00_manifest_sha256": "29a88438da753b33a216f1aec4f106ada55862532fc19c1dc3843b15d8636126",
+  "inputs": {
+    "configs/revision/E01.json": "8bff833c47e05329866de6b07bbac95c8d1d4ed677f3be8000e5734aa657ba96",
+    "scripts/A03_feasibility.py": "312bd780c213bc253c900416d4cb3d0e66ccfce53adbf1ff835baf8c8ac21ea5",
+    "scripts/A04_dynamic_feasibility.py": "2988a36716d0ae9e4afee3fa2b608cb9f185c028ecc188318fc618cd846c91bd",
+    "scripts/run_E01.py": "46d8ea762bda035eefdd3182b7f4c60ece8f53f6d11833f5290cb0b3bc8817da",
+    "simulation/revision/core.py": "b093984c029fbf7eebae8ddff2086977ef1a1c333f748d307921c57b2203b81d",
+    "tests/test_E01.py": "9d7ef2b1290aaafa97d643a6ff94863632c214eeefff0eb73413a13b68108245"
+  },
+  "numerical_settings": {
+    "band_log_odds_boundary_tolerance": 1e-12,
+    "greedy_log_odds_round_decimals": 12
+  },
+  "numpy": "2.4.6",
+  "outputs": {
+    "controls.csv": "65aba1d7e0bac240829b6964c149158db25fd82c1ee3fa0b6d5f5260f9f952be",
+    "mean_trajectories.csv": "2b530c8e3b55ea116a28985767cc003eead896883cee26faecf3024769d7277b",
+    "paired_contrasts.csv": "ddd55e926af2e64d1df31161cb9533c29071051c347f8376451b229da9c53b4d",
+    "summary.csv": "c071b0ac6017bfd30aafbc3d980ba90e17dbd356f34318cd777f19de5c6e0777",
+    "trials.csv.gz": "b57e2e7907a118552147b320f7c26193ebd675a9b22bef56b05dde0dabe509eb"
+  },
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.11.15",
+  "rng": "E00 PCG64 replicate-keyed common potential draws; separate bootstrap seed",
+  "row_counts": {
+    "controls.csv": 1,
+    "mean_trajectories.csv": 9648,
+    "paired_contrasts.csv": 504,
+    "summary.csv": 240,
+    "trials.csv.gz": 240000
+  },
+  "schema_version": 1,
+  "scope": "Matched synthetic model; percentile paired bootstrap descriptive, no multiplicity adjustment; Hoeffding/Clopper-Pearson tail screen not formal simultaneous coverage across grid.",
+  "smoke": false,
+  "status_before": "",
+  "study": "E01",
+  "units": {
+    "duration": "slots",
+    "entropy": "bits",
+    "logloss": "bits per component"
+  }
+}
