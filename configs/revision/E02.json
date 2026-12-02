@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "n": 100,
+  "eta": 0.1,
+  "analytical": {
+    "budgets": [2, 5, 10, 20, 30],
+    "eps": [0.01, 0.05, 0.1, 0.2],
+    "rho": [0, 0.005, 0.01, 0.05, 0.2, 0.5],
+    "targets": [5, 20, 40, 60, 80],
+    "durations": [10, 20, 30, 60, 120]
+  },
+  "simulation": {
+    "eps": 0.1,
+    "rho": 0.2,
+    "q": 0,
+    "budgets": [2, 5, 10, 20, 30],
+    "eta_budgets": [5, 10, 20],
+    "etas": [0.01, 0.05, 0.1, 0.2, 0.3, 0.4],
+    "prior_regimes": ["uniform", "alternating", "sparse"],
+    "prior_budget": 10,
+    "uniform_targets": [5, 20, 40, 60, 80],
+    "prior_target_fraction": 0.6,
+    "primary_uniform_target": 60,
+    "horizon": 200,
+    "replicates": 1000,
+    "batch_size": 100,
+    "master_seed": 20261202,
+    "bootstrap_seed": 20261203,
+    "bootstrap_resamples": 2000
+  },
+  "classification_tolerance_slots": 1e-8
+}
