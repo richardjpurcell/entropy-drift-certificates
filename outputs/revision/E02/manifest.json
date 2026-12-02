@@ -1,0 +1,143 @@
+{
+  "actual_replicates": 1000,
+  "actual_seed": 20261202,
+  "bound_alarms": 0,
+  "code_commit": "8fac057535dff03bf0bc5e7b41872fc800859b90",
+  "config": {
+    "analytical": {
+      "budgets": [
+        2,
+        5,
+        10,
+        20,
+        30
+      ],
+      "durations": [
+        10,
+        20,
+        30,
+        60,
+        120
+      ],
+      "eps": [
+        0.01,
+        0.05,
+        0.1,
+        0.2
+      ],
+      "rho": [
+        0,
+        0.005,
+        0.01,
+        0.05,
+        0.2,
+        0.5
+      ],
+      "targets": [
+        5,
+        20,
+        40,
+        60,
+        80
+      ]
+    },
+    "classification_tolerance_slots": 1e-08,
+    "eta": 0.1,
+    "n": 100,
+    "schema_version": 1,
+    "simulation": {
+      "batch_size": 100,
+      "bootstrap_resamples": 2000,
+      "bootstrap_seed": 20261203,
+      "budgets": [
+        2,
+        5,
+        10,
+        20,
+        30
+      ],
+      "eps": 0.1,
+      "eta_budgets": [
+        5,
+        10,
+        20
+      ],
+      "etas": [
+        0.01,
+        0.05,
+        0.1,
+        0.2,
+        0.3,
+        0.4
+      ],
+      "horizon": 200,
+      "master_seed": 20261202,
+      "primary_uniform_target": 60,
+      "prior_budget": 10,
+      "prior_regimes": [
+        "uniform",
+        "alternating",
+        "sparse"
+      ],
+      "prior_target_fraction": 0.6,
+      "q": 0,
+      "replicates": 1000,
+      "rho": 0.2,
+      "uniform_targets": [
+        5,
+        20,
+        40,
+        60,
+        80
+      ]
+    }
+  },
+  "dirty_before": false,
+  "e01_manifest_sha256": "9874ccf3e8c85216d1d4e172b51a77fc67aaabe8451500f665c015b8800fae5a",
+  "inputs": {
+    "configs/revision/E02.json": "0b3833c890c9fa509990502bbf9d62eefdcb8bdc82a5ceaced0ec92020c6f08c",
+    "scripts/A03_feasibility.py": "312bd780c213bc253c900416d4cb3d0e66ccfce53adbf1ff835baf8c8ac21ea5",
+    "scripts/A04_dynamic_feasibility.py": "2988a36716d0ae9e4afee3fa2b608cb9f185c028ecc188318fc618cd846c91bd",
+    "scripts/run_E01.py": "46d8ea762bda035eefdd3182b7f4c60ece8f53f6d11833f5290cb0b3bc8817da",
+    "scripts/run_E02.py": "d582ca0c431f9de0b74cc7d385cbffe8116a18688eccaeff3221947cbdfaccf2",
+    "simulation/revision/core.py": "b093984c029fbf7eebae8ddff2086977ef1a1c333f748d307921c57b2203b81d",
+    "tests/test_E02.py": "d6e46362a268c65e72697fea33feec87ee3f3a4855d77f7c1c50c64d8601d599"
+  },
+  "mode": "primary",
+  "numerical_settings": {
+    "band_log_odds_boundary_tolerance": 1e-12,
+    "greedy_log_odds_round_decimals": 12,
+    "quadrature": "4096 left rectangles; floating-point, not interval certified"
+  },
+  "numpy": "2.4.6",
+  "outputs": {
+    "analytical_grid.csv": "f0a6230d7f27b07e739d06d029bb8c099cafbf69fa78f2c091bb7dec119cc216",
+    "classification_counts.csv": "9263b0a6ce934d34b8b0eb8e67e128d14d4b9c19597bbf92151695bc0c29e6ec",
+    "mean_trajectories.csv": "231ff5665d2f0d3e422aa6fbf62adc3693b3ff223206820a0233c5df86f070e9",
+    "new_certifications.csv": "37383bf8278e80fb6aef68be279f947c9b3d01c70fb2c8e5343d2b2daf91f4c2",
+    "overlap_controls.csv": "9a1ac710abc7d1e73acaf2d1b2b331945f8b81cd727bbd6e3f300e43b2eeee36",
+    "paired_contrasts.csv": "6886b13f9d9dfdcd6958ffe81cfa09fa65a28c7d197efc59c74db67a3e2397f7",
+    "requirements.csv": "05af7d3dfcadbf3b087ff55902f59490cbeb5df46726e3d7bd37cdf6a3f168a4",
+    "simulation_summary.csv": "9c2323bab6923554c588a80f39de6de78d9ca7358f06f702af233dc495dcb4b4",
+    "simulation_trials.csv.gz": "e8f447a5e96b306d824cfe1134d0afddb077167bffcb6209cfc479ae4ab1a90c",
+    "v14_illustration.csv": "95cfeb0c2dbfc9a82d50e939efa93ec15073664d1f9f6ec9ff615a8c3890ed2e"
+  },
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.11.15",
+  "row_counts": {
+    "analytical_grid.csv": 600,
+    "classification_counts.csv": 55,
+    "mean_trajectories.csv": 8643,
+    "new_certifications.csv": 44,
+    "overlap_controls.csv": 16,
+    "paired_contrasts.csv": 666,
+    "requirements.csv": 3000,
+    "simulation_summary.csv": 183,
+    "simulation_trials.csv.gz": 183000,
+    "v14_illustration.csv": 1
+  },
+  "schema_version": 1,
+  "scope": "Synthetic matched model; grid fractions not deployment prevalence; paired bootstrap descriptive; near equality inconclusive; screening not proof.",
+  "status_before": "",
+  "study": "E02"
+}

@@ -1,0 +1,17 @@
+policy,target,max_abs_difference,passed
+RR,20,0.0,True
+AGE,20,0.0,True
+BAND,20,0.0,True
+GREEDY,20,0.0,True
+RR,40,0.0,True
+AGE,40,0.0,True
+BAND,40,0.0,True
+GREEDY,40,0.0,True
+RR,60,0.0,True
+AGE,60,0.0,True
+BAND,60,0.0,True
+GREEDY,60,0.0,True
+RR,80,0.0,True
+AGE,80,0.0,True
+BAND,80,0.0,True
+GREEDY,80,0.0,True
