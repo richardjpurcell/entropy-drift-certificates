@@ -1,0 +1,89 @@
+{
+  "actual_replicates": 1000,
+  "actual_seed": 20261202,
+  "bound_alarms": 0,
+  "code_commit": "a9b5359b14776848cffc731dc9cead018abe6e5b",
+  "config": {
+    "batch_size": 100,
+    "bootstrap_resamples": 2000,
+    "bootstrap_seed": 20261203,
+    "budgets": [
+      2,
+      5,
+      10,
+      20,
+      30
+    ],
+    "classification_tolerance_slots": 1e-08,
+    "duration": 20,
+    "eps": 0.1,
+    "eta": 0.1,
+    "horizon": 200,
+    "illustrative_slot_seconds": 15,
+    "master_seed": 20261202,
+    "n": 100,
+    "prior": 0.5,
+    "q": [
+      0,
+      0.001,
+      0.003,
+      0.01
+    ],
+    "replicates": 1000,
+    "rho": [
+      0.005,
+      0.2
+    ],
+    "schema_version": 1,
+    "targets": [
+      60,
+      20
+    ]
+  },
+  "dirty_before": false,
+  "e04_manifest_sha256": "c5be90b707a885ddf73be411f27f941623e23940ddb2fcd945306de07a4764ec",
+  "inputs": {
+    "configs/revision/E05.json": "6584a00e40df997ab495ea89bcf6cea716d7ad95b2ede31978aa360278f640b2",
+    "scripts/A03_feasibility.py": "312bd780c213bc253c900416d4cb3d0e66ccfce53adbf1ff835baf8c8ac21ea5",
+    "scripts/A04_dynamic_feasibility.py": "2988a36716d0ae9e4afee3fa2b608cb9f185c028ecc188318fc618cd846c91bd",
+    "scripts/run_E01.py": "46d8ea762bda035eefdd3182b7f4c60ece8f53f6d11833f5290cb0b3bc8817da",
+    "scripts/run_E02.py": "d582ca0c431f9de0b74cc7d385cbffe8116a18688eccaeff3221947cbdfaccf2",
+    "scripts/run_E03.py": "681d19f801940145f41f718083aacf811764cb71fd0ab10eedc35c3c547468bc",
+    "scripts/run_E04.py": "62ace2991fcfbd6572f8e48de7db6570d61a9bfbfe41c677b951d4981ad5da00",
+    "scripts/run_E05.py": "2fb32e2118fe82fbf98b4c96118d819823451f99d68967d961adea78886581f5",
+    "simulation/revision/core.py": "b093984c029fbf7eebae8ddff2086977ef1a1c333f748d307921c57b2203b81d",
+    "tests/test_E05.py": "4eb52bbf7a6a0c406023223d06147272baf7f471c030aa9de808724149363d7d"
+  },
+  "mode": "primary",
+  "new_runs": 58000,
+  "numpy": "2.4.6",
+  "outputs": {
+    "analytical_grid.csv": "0753a41f4b7a88dd1e5413abdd633f37c3343ab1ca7702c9a4bd2a9d7cb79b21",
+    "configuration_decisions.csv": "dcfab1947503bf4942a3d3c96f9e9439898c91276982937d96e692f3ee653d89",
+    "paired_contrasts.csv": "f25a8cec8b7d9d772d268d3602281361eb6a8111d7306d013e60834bbd91c077",
+    "reuse_controls.csv": "aa26e3dfdfc7330f9a46203cd99d15a5ffab1c4ca4ddf82d15dc78b97285bac1",
+    "source_inventory.csv": "38782cb03ef3d5c68241d25ee285363224f6eed8d028e53d8b2e68571e7d3ba6",
+    "summary.csv": "88355f65658798da9a04bd956016555290908e8c06f8cc277f7df3cfb30d1582",
+    "trials.csv.gz": "b08b0c35baf3470062558285683cbb41b13e8a9f05166b597a880166f6c9023a"
+  },
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.11.15",
+  "row_counts": {
+    "analytical_grid.csv": 80,
+    "configuration_decisions.csv": 16,
+    "paired_contrasts.csv": 240,
+    "reuse_controls.csv": 44,
+    "source_inventory.csv": 40,
+    "summary.csv": 160,
+    "trials.csv.gz": 160000
+  },
+  "schema_version": 1,
+  "scope": "Illustrative synthetic design, fixed expected-time requirement not deadline guarantee; same-seed reused trials are not independent replications; hit by D descriptive; minimum certified budget among tested configurations only; no operational calibration.",
+  "source_manifests": {
+    "E01": "9874ccf3e8c85216d1d4e172b51a77fc67aaabe8451500f665c015b8800fae5a",
+    "E02": "3aa382e4a4071238885615fa74fff4ff3beb116e6a27660052586f95a586d4af",
+    "E03": "bedaa2c0da05c282770c3e0d81899e5301257bb5d1898c3f5f650f9b40abd3ae"
+  },
+  "status_before": "",
+  "study": "E05"
+}
